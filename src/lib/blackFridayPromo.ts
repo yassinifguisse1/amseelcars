@@ -15,10 +15,11 @@ import { getCarBySlug } from "@/data/cars";
  * Keep the current fleet rates independently with `keepPricesAfterPromo`.
  */
 export const BLACK_FRIDAY_PROMO = {
+  // Owner request (2026-12-11): end the campaign and restore catalog prices.
   enabled: false,
-  topBarEnabled: true,
+  topBarEnabled: false,
   /** Retain these daily rates even when the design is off or the campaign ends. */
-  keepPricesAfterPromo: true,
+  keepPricesAfterPromo: false,
   /** Inclusive end — Morocco local (UTC+1 in Nov). */
   endsAt: "2026-12-01T23:59:59+01:00",
   code: "BLACKFRIDAY",
