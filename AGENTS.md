@@ -1,10 +1,9 @@
 # Project instructions
 
-## Gift wheel: keep disabled
+## Gift wheel: enabled
 
-The owner requested on 2026-11-23 that the gift wheel stay disabled until they explicitly ask to bring it back.
+The owner explicitly requested restoring the gift wheel on 2026-12-11. This supersedes the temporary disable request from 2026-11-23.
 
-- Keep `WHEEL_OF_CHANCE_ENABLED = false` in `src/lib/wheelOfChance.ts`.
-- Do not re-enable it automatically after Black Friday, on a schedule, or during design, promotion, or deployment work.
-- Only an explicit new request from the owner to restore the wheel authorizes enabling it.
-- The existing disabled state hides the popup and ignores saved wheel gifts in bookings. Preserve stored claims for a possible future reactivation.
+- Keep `WHEEL_OF_CHANCE_ENABLED = true` in `src/lib/wheelOfChance.ts` unless the owner asks to disable it again.
+- Preserve the existing dismissal cooldown and saved claims. Visitors who have already spun should not receive another spin.
+- Saved wheel gifts apply in bookings again while the wheel is enabled.
